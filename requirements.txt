@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+resend
+python-dotenv
+google-generativeai
+python-multipart
+xgboost
+numpy
+scikit-learn
+requests
